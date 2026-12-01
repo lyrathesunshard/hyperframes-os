@@ -1,5 +1,9 @@
 # Hyperframes
 
+<!-- hf-os: fork pointer, see os/PATCHES.md -->
+
+> **This checkout is hf-os, an independent fork.** Read [os/README.md](os/README.md) first: fork features (OS-01..OS-04), the upstream sync model, and the rule that fork code lives under `os/`, `packages/*/src/os/`, `skills/hf-os-*` and `scripts/os/`, with every edit to an upstream file tagged `hf-os:` and logged in `os/PATCHES.md`.
+
 Open-source video rendering framework: write HTML, render video.
 
 ## Skills
